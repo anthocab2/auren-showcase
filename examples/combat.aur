@@ -1,0 +1,4 @@
+function damage()
+    return 12 / 0
+end
+show damage()

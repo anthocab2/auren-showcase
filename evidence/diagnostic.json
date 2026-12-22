@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "diagnostics": [
+    {
+      "code": "AUR-RUN-DIVISION-BY-ZERO",
+      "phase": "runtime",
+      "severity": "error",
+      "message": "Division by zero",
+      "path": "combat.aur",
+      "location": {
+        "line": 2,
+        "column": 15
+      },
+      "details": {},
+      "call_chain": [
+        {
+          "function": "damage",
+          "location": {
+            "line": 4,
+            "column": 12
+          }
+        }
+      ]
+    }
+  ]
+}
